@@ -1,0 +1,11 @@
+{
+  "name": "devarsh-skills",
+  "owner": { "name": "devarshbhatia" },
+  "plugins": [
+    {
+      "name": "all-my-skills",
+      "source": "./plugins/all-my-skills",
+      "description": "gstack-game (29 game-dev skills) plus find-skill"
+    }
+  ]
+}
