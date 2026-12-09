@@ -33,3 +33,6 @@ gstack-game is installed at `.claude/skills/gstack-game` (project) and `~/.claud
 - `/careful` — warn before destructive actions
 - `/guard` — restrict edits to a safe scope
 - `/unfreeze` — lift a `/guard` restriction
+
+## How to talk to the user
+When explaining skills, installing, or setup: use very simple words, short click-by-click steps, no jargon.
